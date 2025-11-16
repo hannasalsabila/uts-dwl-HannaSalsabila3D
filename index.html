@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">Royal Dashboard</div>
+            <input type="text" class="search-box" placeholder="Cari Mahasiswa, Kelas, Aktivitas dll...">
+        </header>
+
+        <div class="main-layout">
+            <ul>
+                <li><a href="#" id="home-reload" onclick="home()">Home</a></li>
+                <li><a href="#" onclick="mahasiswa()">Mahasiswa</a></li>
+                <li><a href="#" onclick="kelas()">Kelas</a></li>
+                <li><a href="#">Aktivitas</a></li>
+                <li><a href="#">Statistik</a></li>
+                <li><a href="#">Dokumen</a></li>
+                <li><a href="#">Pengaturan</a></li>
+                <li><a href="#" id="exit-reload" onclick="signout()">Keluar</a></li>  
+            </ul>
+
+            <main class="content">
+                <div class="welcome-card">
+                    <div class="welcome-info">
+                        <h1 id="selamat">Selamat Datang, Hanna Salsabila<br>Kelas SI-3D</h1>
+                        <p class="description">Kamu memiliki Statistik, 3 Progres Kelas, 4 Aktifitas Selanjutnya dan 3 Lampiran Dokumen yang perlu pada aplikasi ini.</p>
+                    </div>
+                    <div class="avatar">
+                        <img src="gambar.jpeg" alt="">
+                    </div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <!-- Statistik Mahasiswa -->
+                    <div class="card statistics-card">
+                        <h3>Statistik Mahasiswa</h3>
+                        <div class="chart-wrapper">
+                            <div class="Chart">
+                        <img src="diagram.svg" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                    <!-- Progres Kelas -->
+                    <div class="card progress-card">
+                        <h3>Progres Kelas</h3>
+                        <div class="progress-list">
+                            <div class="progress-item">
+                                <strong>Matakuliah A</strong>
+                                <span class="percent">70 Persen</span>
+                            </div>
+                            <div class="progress-item">
+                                <strong>Matakuliah A</strong>
+                                <span class="percent">73 Persen</span>
+                            </div>
+                            <div class="progress-item">
+                                <strong>Matakuliah A</strong>
+                                <span class="percent">80 Persen</span>
+                            </div>
+                            <div class="progress-item">
+                                <strong>Matakuliah A</strong>
+                                <span class="percent">78 Persen</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Aktivitas Selanjutnya -->
+                    <div class="card activity-card">
+                        <h3>Aktifitas Selanjutnya</h3>
+                        <div class="activity-list">
+                            <div class="activity-item">
+                                <strong>Perkuliahan Daring 1</strong>
+                                <span class="date">Senin, 11 Januari 2025</span>
+                            </div>
+                            <div class="activity-item">
+                                <strong>Perkuliahan Daring 2</strong>
+                                <span class="date">Senin, 18 Januari 2025</span>
+                            </div>
+                            <div class="activity-item">
+                                <strong>Perkuliahan Daring 3</strong>
+                                <span class="date">Senin, 25 Maret 2025</span>
+                            </div>
+                            <div class="activity-item">
+                                <strong>Perkuliahan Daring 4</strong>
+                                <span class="date">Senin, 16 April 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dokumen Section -->
+                <div class="documents-section">
+                    <h3>Aktifitas Selanjutnya</h3>
+                    <div class="document-list">
+                        <div class="document-item">
+                            <div class="doc-info">
+                                <span class="doc-title">Lampiran Dokumen 1 •</span>
+                                <span class="doc-desc">Matakuliah A | Tugas Bersama Perkuliahan Daring</span>
+                            </div>
+                            <a href="#" class="doc-link">Lihat Dokumen</a>
+                        </div>
+                        <div class="document-item">
+                            <div class="doc-info">
+                                <span class="doc-title">Lampiran Dokumen 2 •</span>
+                                <span class="doc-desc">Matakuliah B | Tugas Bersama Perkuliahan Daring</span>
+                            </div>
+                            <a href="#" class="doc-link">Lihat Dokumen</a>
+                        </div>
+                        <div class="document-item">
+                            <div class="doc-info">
+                                <span class="doc-title">Lampiran Dokumen 3 •</span>
+                                <span class="doc-desc">Matakuliah C | Tugas Bersama Perkuliahan Daring</span>
+                            </div>
+                            <a href="#" class="doc-link">Lihat Dokumen</a>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
